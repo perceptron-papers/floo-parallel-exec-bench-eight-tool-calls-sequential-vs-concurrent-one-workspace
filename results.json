@@ -1,0 +1,91 @@
+{
+  "create_s": 0.837,
+  "sequential_s": 24.619,
+  "seq": [
+    {
+      "i": 0,
+      "wall_s": 3.198,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 0, \\\"inner_s\\\": 2.013}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 1,
+      "wall_s": 3.381,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 1, \\\"inner_s\\\": 2.01}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 2,
+      "wall_s": 3.012,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 2, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 3,
+      "wall_s": 2.79,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 3, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 4,
+      "wall_s": 2.916,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 4, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 5,
+      "wall_s": 2.933,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 5, \\\"inner_s\\\": 2.01}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 6,
+      "wall_s": 3.098,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 6, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 7,
+      "wall_s": 3.289,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 7, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    }
+  ],
+  "parallel_s": 3.537,
+  "par": [
+    {
+      "i": 0,
+      "wall_s": 3.244,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 0, \\\"inner_s\\\": 2.013}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 1,
+      "wall_s": 3.403,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 1, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 2,
+      "wall_s": 3.497,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 2, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 3,
+      "wall_s": 3.349,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 3, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 4,
+      "wall_s": 2.97,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 4, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 5,
+      "wall_s": 3.249,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 5, \\\"inner_s\\\": 2.018}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 6,
+      "wall_s": 3.526,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 6, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    },
+    {
+      "i": 7,
+      "wall_s": 3.175,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 7, \\\"inner_s\\\": 2.009}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+    }
+  ],
+  "ls_out": "{\"data\":{\"files\":[{\"name\":\"0.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"1.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"2.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"3.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"4.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"5.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"6.json\",\"size\":38,\"type\":\"file\"},{\"name\":\"7.json\",\"size\":38,\"type\":\"file\"}]},\"success\":true}",
+  "verify_out": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"[0, 1, 2, 3, 4, 5, 6, 7]\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}"
+}
